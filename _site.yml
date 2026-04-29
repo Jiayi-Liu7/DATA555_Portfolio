@@ -1,0 +1,23 @@
+name: "Jiayi Liu Portfolio"
+output_dir: docs
+navbar:
+  title: "Jiayi Liu"
+  left:
+    - text: "Home"
+      href: index.html
+      icon: fa-home
+    - text: "CV"
+      href: cv.html
+      icon: fa-file-pdf
+    - text: "Projects"
+      href: projects.html
+      icon: fa-chart-bar
+  right:
+    - icon: fa-github
+      href: https://github.com/Jiayi-Liu7
+    - icon: fa-linkedin
+      href: linkedin.com/in/jiayi-liu-1587a02bb
+output:
+  html_document:
+    theme: cosmo
+    css: styles.css

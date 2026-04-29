@@ -1,0 +1,18 @@
+---
+title: "Data Science Portfolio"
+---
+
+<p>Below is a selection of my recent graduate-level data science and biostatistics projects.</p>
+
+<div class="project-grid">
+<div class="project-card">
+<h3>DATA 550 Final Project</h3>
+<p>A comprehensive data science project demonstrating advanced analytics, reproducible data processing, and reporting. This repository contains the complete pipeline, code organization, and analytical results for the final assessment.</p>
+<a href="https://github.com/Jiayi-Liu7/550_final_proj4" class="custom-btn" target="_blank">View on GitHub</a>
+</div>
+<div class="project-card">
+<h3>NDD Racial Disparity Capstone</h3>
+<p>An epidemiological case-control study utilizing Emory Electronic Health Records (EHR) to investigate racial disparities in the diagnosis of neurodegenerative diseases, such as Alzheimer's and Parkinson's. This project examines whether observed diagnostic differences between Black/African American and White populations reflect true biological disease patterns or systemic underdiagnosis in primary care.</p>
+<a href="https://github.com/Jiayi-Liu7/NDD_Racial_Disparity" class="custom-btn" target="_blank">View on GitHub</a>
+</div>
+</div>

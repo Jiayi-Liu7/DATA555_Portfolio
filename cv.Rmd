@@ -1,0 +1,8 @@
+---
+title: "Curriculum Vitae"
+---
+
+<div style="margin-bottom: 20px;">
+<a href="files/Jiayi_Liu_Resume.pdf" class="custom-btn" target="_blank">Download Full CV (PDF)</a>
+</div>
+<iframe src="files/Jiayi_Liu_Resume.pdf" width="100%" height="800px" style="border: 2px solid #ccc; border-radius: 8px;"></iframe>

@@ -1,0 +1,37 @@
+---
+title: "Jiayi Liu | About Me"
+---
+
+<div class="row" style="margin-top: 40px;">
+<div class="col-md-4 text-center">
+<div style="padding: 20px;">
+<img src="images/profile.png" alt="Jiayi Liu" style="width: 100%; max-width: 250px; border-radius: 50%; border: 8px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+<h3 style="margin-top: 20px;">Jiayi Liu</h3>
+<p style="color: #666;">MSPH in Biostatistics Student</p>
+<div style="margin-top: 15px;">
+<a href="https://github.com/Jiayi-Liu7" target="_blank" style="margin: 0 10px; font-size: 1.5em; color: #333;">GitHub</a>
+<a href="https://www.linkedin.com/in/jiayi-liu-1587a02bb" target="_blank" style="margin: 0 10px; font-size: 1.5em; color: #0077b5;">LinkedIn</a>
+<a href="mailto:liujiayi.ljy@outlook.com" style="margin: 0 10px; font-size: 1.5em; color: #d44638;">Email</a>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div style="padding: 20px;">
+<h2>Hello!</h2>
+<p style="font-size: 1.1em; line-height: 1.6;">I am a Master of Science in Public Health candidate in <b>Biostatistics at Emory University</b>. My academic journey began at <b>Wake Forest University</b>, where I earned a Bachelor of Science in Mathematics with a minor in Computer Science.</p>
+<p style="font-size: 1.1em; line-height: 1.6;">With a strong foundation in mathematical modeling and programming, I am passionate about bridging the gap between raw data and actionable public health insights. My expertise includes <b>Python, SQL, R, and Java</b>, with a specific focus on <b>Machine Learning</b> (Reinforcement Learning) and <b>Data Engineering</b>.</p>
+<p style="font-size: 1.1em; line-height: 1.6;">Previously, I have worked as a <b>Data Analyst Intern at Arclin</b>, where I developed custom AI agents for automated data extraction, and as an <b>ESG Data Analyst Intern at Sina Finance</b>. I thrive on solving complex problems and building reproducible data pipelines.</p>
+<hr style="margin: 30px 0;">
+<h4>Research Interests</h4>
+<ul>
+<li><b>Biostatistical Modeling:</b> Clinical trial data and longitudinal analysis.</li>
+<li><b>AI & Public Health:</b> Applying LLMs and Reinforcement Learning to biomedical datasets.</li>
+<li><b>Data Engineering:</b> Database design (SQL) and automated web scraping.</li>
+</ul>
+<div style="margin-top: 30px;">
+<a href="cv.html" class="custom-btn">View My CV</a>
+<a href="projects.html" class="custom-btn" style="margin-left: 10px; background-color: #6c757d;">Explore Projects</a>
+</div>
+</div>
+</div>
+</div>
